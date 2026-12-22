@@ -24,7 +24,7 @@ export function llmsTxt() {
 - Teléfono y WhatsApp: ${CONTACTO.telefono}
 - Email: ${CONTACTO.email}
 - Horario: ${CONTACTO.horario.replace(/ /g, ' ')}
-${SITE.apertura ? `- Apertura del centro: ${SITE.apertura}. Ya se puede pedir información por teléfono o WhatsApp.\n` : ''}- Zona: La Puebla de Alfindén y alrededores (${listaY([...ZONA.municipios, ...ZONA.zaragoza.map((b) => `${b} (Zaragoza)`)])}).
+${SITE.proximaApertura ? `- Apertura del centro: próximamente. Ya se puede pedir información por teléfono o WhatsApp.\n` : ''}- Zona: La Puebla de Alfindén y alrededores (${listaY([...ZONA.municipios, ...ZONA.zaragoza.map((b) => `${b} (Zaragoza)`)])}).
 - Atención online: psicología, logopedia y nutrición.
 
 ## Especialidades

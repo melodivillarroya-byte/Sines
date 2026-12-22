@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { AREAS, CONTACTO } from '../services/areas'
 import { SITE } from '../config'
 import { useWhatsApp } from '../hooks/useWhatsApp'
-import { BLOQUES, TARIFARIO_ANIO, TARIFARIO_VIGENCIA } from '../services/tarifas'
+import { BLOQUES, TARIFARIO_ANIO } from '../services/tarifas'
 
 
 export default function Tarifas() {
@@ -27,7 +27,7 @@ export default function Tarifas() {
             Llamar al {CONTACTO.telefono}
           </a>
         </div>
-        <p className="mb-0 mt-4 text-[.85rem] text-[#5B655D]">Precios vigentes desde {TARIFARIO_VIGENCIA}, fecha de apertura del centro.</p>
+        <p className="mb-0 mt-4 text-[.85rem] text-[#5B655D]">Precios vigentes en {TARIFARIO_ANIO}.</p>
       </section>
 
       <div className="mt-14 grid gap-5 md:grid-cols-2">

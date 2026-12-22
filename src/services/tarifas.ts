@@ -3,7 +3,6 @@
  * Actualiza aquí los precios cuando cambie el tarifario.
  */
 export const TARIFARIO_ANIO = '2027'
-export const TARIFARIO_VIGENCIA = 'febrero de 2027'
 
 export type Tarifa = { servicio: string; detalle: string; precio: string }
 

@@ -27,7 +27,7 @@ export const OFERTAS: Oferta[] = [
   {
     id: 'logopeda',
     puesto: 'Logopeda (media jornada)',
-    resumen: `En Sinestesya abrimos${SITE.apertura ? ` en ${SITE.apertura}` : ''} un centro de salud integral donde psicología, fisioterapia, nutrición y logopedia trabajan juntas. Buscamos al o la logopeda que complete el equipo y que quiera construir el servicio desde el principio, con pacientes derivados por el propio centro.`,
+    resumen: `En Sinestesya ${SITE.proximaApertura ? 'abriremos próximamente' : 'tenemos'} un centro de salud integral donde psicología, fisioterapia, nutrición y logopedia trabajan juntas. Buscamos al o la logopeda que complete el equipo y que quiera construir el servicio desde el principio, con pacientes derivados por el propio centro.`,
     queHaras: [
       'Evaluar e intervenir en dificultades de lenguaje, habla y lectoescritura en infancia, y en estimulación temprana.',
       'Coordinarte con psicología infantil, nutrición y fisioterapia en casos compartidos.',
