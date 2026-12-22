@@ -128,9 +128,9 @@ export default function Reservar() {
   if (!SITE.reservasAbiertas || estado === 'cerrado') return (
     <div className="wrap mt-14">
       <div className="mx-auto max-w-[720px] forma-a bg-amarillo/40 p-8 text-center">
-        <span className="lab">{SITE.apertura ? `Abrimos en ${SITE.apertura}` : 'Pedir cita'}</span>
+        <span className="lab">{SITE.proximaApertura ? 'Próxima apertura' : 'Pedir cita'}</span>
         <h1 className="my-3 text-[clamp(2rem,5vw,3rem)]">Pide cita por teléfono o WhatsApp</h1>
-        <p className="mx-auto text-soft">{SITE.apertura ? `El centro abre en ${SITE.apertura}. ` : ''}De momento no recogemos citas en la web. Para pedir información o resolver cualquier duda, llámanos o escríbenos por WhatsApp.</p>
+        <p className="mx-auto text-soft">{SITE.proximaApertura ? 'El centro abrirá próximamente. ' : ''}De momento no recogemos citas en la web. Para pedir información o resolver cualquier duda, llámanos o escríbenos por WhatsApp.</p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <a href={`tel:+34${CONTACTO.telefono.replace(/\s/g, '')}`} className="btn">Llamar al {CONTACTO.telefono}</a>
           <a href={wa} target="_blank" rel="noreferrer" className="btn btn-alt">WhatsApp</a>

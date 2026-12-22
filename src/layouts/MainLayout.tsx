@@ -96,11 +96,11 @@ export default function MainLayout() {
         </div>
       </header>
 
-      {(SITE.apertura || !SITE.reservasAbiertas) && (
+      {(SITE.proximaApertura || !SITE.reservasAbiertas) && (
         <div role="status" className={`${franja} border-b border-tinta/10 text-tinta`}>
           <p className="wrap mb-0 py-2 text-center text-[.82rem] leading-snug text-tinta">
-            {SITE.apertura
-              ? <><strong className="font-medium">Abrimos en {SITE.apertura}.</strong> {SITE.reservasAbiertas ? <>Ya puedes <Link to="/reservar" className="font-medium text-tinta underline">reservar tu cita</Link> o escribirnos por WhatsApp al{' '}</> : <>Mientras tanto, para resolver dudas o pedir información, llámanos o escríbenos por WhatsApp al{' '}</>}</>
+            {SITE.proximaApertura
+              ? <><strong className="font-medium">Próxima apertura.</strong> {SITE.reservasAbiertas ? <>Ya puedes <Link to="/reservar" className="font-medium text-tinta underline">reservar tu cita</Link> o escribirnos por WhatsApp al{' '}</> : <>Mientras tanto, para resolver dudas o pedir información, llámanos o escríbenos por WhatsApp al{' '}</>}</>
               : <>Para pedir cita, llámanos o escríbenos por WhatsApp al{' '}</>}
             <a href={`tel:+34${CONTACTO.telefono.replace(/\s/g, '')}`} className="whitespace-nowrap font-medium text-tinta underline">{CONTACTO.telefono}</a>.
           </p>

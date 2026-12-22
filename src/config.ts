@@ -10,8 +10,8 @@ export const SITE = {
   nombre: 'Sinestesya',
   claim: 'Salud integral',
   reservasAbiertas: true,
-  /** Cuándo abre el centro. Se muestra en el aviso superior, en la página de cita y en las preguntas frecuentes. Pon `null` cuando ya esté abierto. */
-  apertura: 'febrero de 2027' as string | null,
+  /** `true` mientras el centro no haya abierto (todavía sin fecha). Muestra «Próxima apertura» en el aviso superior, la página de cita y las preguntas frecuentes. */
+  proximaApertura: true as boolean,
   /** Online desde el 1 de febrero de 2027. Presencial solo desde el 12 y si Sanidad lo permite: poner true entonces. */
   onlineDesde: '2027-02-01',
   presencialDesde: '2027-02-12',
