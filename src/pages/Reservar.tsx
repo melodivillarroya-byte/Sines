@@ -181,6 +181,7 @@ export default function Reservar() {
             </div>
 
             <h2 className="mt-6 !text-[1.35rem]">¿Qué especialidad?</h2>
+            {SITE.reservaOnlineSolo.length > 0 && <p className="mb-3 text-[.95rem] text-soft">De momento solo se puede pedir cita online de psicología. Para las demás especialidades, pulsa «Avísame», escríbenos por WhatsApp y te avisamos en cuanto abramos la reserva.</p>}
             <div className="grid grid-cols-2 gap-2.5">{[...AREAS].sort((a, b) => Number(sePuedeReservar(b.slug)) - Number(sePuedeReservar(a.slug))).map((a) => sePuedeReservar(a.slug)
               ? <button key={a.slug} type="button" aria-pressed={slug === a.slug} onClick={() => { if (slug !== a.slug) { setSlug(a.slug); limpiar() } }} className={`chip ${slug === a.slug ? a.bg : ''}`}>{a.nombre}</button>
               : <a key={a.slug} href={whatsappLink(a.nombre.toUpperCase())} target="_blank" rel="noreferrer" className="chip border-dashed !bg-transparent no-underline">{a.nombre}<small className="block text-soft">Muy pronto. <span className="underline">Avísame</span></small></a>)}

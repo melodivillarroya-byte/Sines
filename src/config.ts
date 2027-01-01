@@ -20,11 +20,19 @@ export const SITE = {
   logopediaReservable: false,
   /** Especialidades que solo se atienden en el centro: no se reservan hasta que abra la atención presencial. */
   soloPresencial: ['fisioterapia'] as string[],
+  /**
+   * De momento solo se puede pedir cita online de estas especialidades; el resto sale
+   * como «Muy pronto. Avísame» (WhatsApp). Dejar la lista vacía ([]) para quitar el límite.
+   * Órbita lo respeta también: solo tienen reserva web los servicios de psicología.
+   */
+  reservaOnlineSolo: ['psicologia'] as string[],
 }
 
 /** ¿Se puede reservar ya esta especialidad en la web? */
-export const sePuedeReservar = (area: string) =>
-  area === 'logopedia' ? SITE.logopediaReservable : !SITE.soloPresencial.includes(area) || SITE.presencialPermitida
+export const sePuedeReservar = (area: string) => {
+  if (SITE.reservaOnlineSolo.length > 0 && !SITE.reservaOnlineSolo.includes(area)) return false
+  return area === 'logopedia' ? SITE.logopediaReservable : !SITE.soloPresencial.includes(area) || SITE.presencialPermitida
+}
 
 /** Función de Órbita que da los huecos y recibe las solicitudes (Supabase). */
 export const RESERVAS_API: string =
